@@ -1,1 +1,1 @@
-You will find details which will go drom the setup, to the available assertions to some basic examples in this wiki pages. If you want to contribuite, don't hesitate and [contact me](https://github.com/riccardooliva91)!
+You will find details which will go from the setup, to the available assertions, to some basic examples in this wiki pages. If you want to contribuite, don't hesitate and [contact me](https://github.com/riccardooliva91)!
