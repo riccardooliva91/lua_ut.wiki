@@ -1,1 +1,1 @@
-Welcome to the lua-ut wiki!
+You will find details which will go drom the setup, to the available assertions to some basic examples in this wiki pages. If you want to contribuite, don't hesitate and [contact me](https://github.com/riccardooliva91)!
