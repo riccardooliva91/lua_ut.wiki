@@ -39,7 +39,7 @@ function testMyFirstTest()
 	end
 
 	function self.testMyTestMethod() -- the test method
-		local test   = require('src.TestedClass.lua')
+		local test   = require('src.TestedClass')
                 local result = test.testedMethodWhichReturnsTrue()
                 self.assertTrue(result)
 	end
